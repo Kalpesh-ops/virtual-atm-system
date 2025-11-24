@@ -1,5 +1,14 @@
 # Virtual ATM System
 
+## 📦 Quick Run (Executable)
+To run the application immediately without compiling:
+
+```bash
+java -jar VirtualATM.jar
+```
+
+*Note: Ensure the `data` folder is in the same directory as the jar file.*
+
 ## Overview
 A brief paragraph describing the project as a Java-based Console Application that simulates core banking operations using a file-based database. It provides a realistic simulation of ATM functionalities including authentication, transaction processing, and record keeping.
 
