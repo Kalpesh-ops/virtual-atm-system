@@ -8,8 +8,6 @@ import java.util.List;
 
 /**
  * Handles CSV file operations for data persistence.
- * 
- * @author Kalpesh Parashar
  */
 public class DataHandler {
     private static final String USERS_FILE = "data/users.csv";

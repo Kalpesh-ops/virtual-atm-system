@@ -3,6 +3,10 @@ package com.virtualatm.main;
 import com.virtualatm.service.ATMService;
 import java.util.Scanner;
 
+/**
+ * Main entry point for the Virtual ATM System.
+ * Handles user interaction and CLI loop.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

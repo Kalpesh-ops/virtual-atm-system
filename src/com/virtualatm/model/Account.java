@@ -1,5 +1,8 @@
 package com.virtualatm.model;
 
+/**
+ * Represents a user account in the Virtual ATM System.
+ */
 public class Account {
     private String accountNumber;
     private String userName;

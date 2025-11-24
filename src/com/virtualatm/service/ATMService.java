@@ -15,8 +15,6 @@ import java.util.UUID;
 
 /**
  * Service layer handling business logic for ATM operations.
- * 
- * @author Kalpesh Parashar
  */
 public class ATMService {
     private Account currentAccount;

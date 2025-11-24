@@ -4,8 +4,6 @@ import java.util.Base64;
 
 /**
  * Utility class for security operations like PIN encryption.
- * 
- * @author Kalpesh Parashar
  */
 public class SecurityUtils {
     public static String encryptPIN(String pin) {
