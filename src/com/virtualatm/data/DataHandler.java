@@ -27,10 +27,10 @@ public class DataHandler {
                 }
                 String[] parts = line.split(",");
                 if (parts.length == 4) {
-                    String accNum = parts[0];
-                    String userName = parts[1];
-                    String encPin = parts[2];
-                    double balance = Double.parseDouble(parts[3]);
+                    String accNum = parts[0].trim();
+                    String userName = parts[1].trim();
+                    String encPin = parts[2].trim();
+                    double balance = Double.parseDouble(parts[3].trim());
                     accounts.add(new Account(accNum, userName, encPin, balance));
                 }
             }
