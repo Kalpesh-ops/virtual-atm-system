@@ -1,4 +1,6 @@
 # Project Statement
+**Student Name:** Kalpesh Parashar
+**Project:** Virtual ATM System
 
 ## 1. Problem Statement
 Traditional banking simulations often lack persistence or security, resetting data every time the application restarts. This project solves that limitation by creating a lightweight, secure ATM simulation that persists data across sessions using file-based storage, without the overhead of heavy database dependencies.

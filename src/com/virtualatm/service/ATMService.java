@@ -13,6 +13,11 @@ import java.util.Date;
 import java.util.List;
 import java.util.UUID;
 
+/**
+ * Service layer handling business logic for ATM operations.
+ * 
+ * @author Kalpesh Parashar
+ */
 public class ATMService {
     private Account currentAccount;
     private DataHandler dataHandler;

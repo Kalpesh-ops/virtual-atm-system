@@ -1,5 +1,10 @@
 package com.virtualatm.model;
 
+/**
+ * Represents a financial transaction in the Virtual ATM System.
+ * 
+ * @author Kalpesh Parashar
+ */
 public class Transaction {
     private String transactionId;
     private String accountNumber;
